@@ -533,10 +533,6 @@
     color: var(--color-on-error-container, #7f1d1d);
   }
 
-  form.is-submitted > :not([data-form-feedback]):not([data-form-feedback-stack]) {
-    display: none;
-  }
-
   /* Anchor targets: scroll-margin z uwzglednieniem fixed navbar */
   :target {
     scroll-margin-top: calc(var(--site-header-height, 5.75rem) + 1rem);

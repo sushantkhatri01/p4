@@ -11,5 +11,5 @@ A business website template (Astro + Tailwind v4) for creative agencies, design 
 ## Machine-readable notes
 
 - Sitemap: /sitemap-index.xml
-- Contact: contact form on the homepage
+- Contact: phone and WhatsApp links.
 - Language: configurable with the `lang` prop in `Layout`

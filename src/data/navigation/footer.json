@@ -17,7 +17,7 @@
     "title": "Free estimate",
     "description": "Send an inquiry and we will prepare a no-obligation cost estimate and timeline.",
     "ctaLabel": "Request a quote",
-    "ctaHref": "#studio-section-contact-form",
+    "ctaHref": "tel:+9779803205531",
     "imageSrc": "/assets/placeholders/image-landscape.svg",
     "imageAlt": "Promotional section image placeholder"
   },

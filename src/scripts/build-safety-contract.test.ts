@@ -49,14 +49,4 @@ describe("build safety scripts", () => {
     expect(fs.existsSync(path.join(root, "node_modules/.cache/scope-pages-manifest.json"))).toBe(false);
   });
 
-  it("removes server-only PHP files from the generated static output", () => {
-    const root = makeTemporaryProject("nova clean dist test");
-    const dist = path.join(root, "dist");
-    fs.mkdirSync(dist, { recursive: true });
-    fs.writeFileSync(path.join(dist, "send-form.php"), "<?php echo 'private';");
-
-    execFileSync(process.execPath, [path.join(projectRoot, "src/scripts/clean-dist.mjs")], { cwd: root });
-
-    expect(fs.existsSync(path.join(dist, "send-form.php"))).toBe(false);
-  });
 });

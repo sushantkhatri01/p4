@@ -32,8 +32,7 @@ const DEFAULT_STEPS: StepItem[] = [
 const STEP_ICONS = ['pencil', 'calculator', 'check-circle'];
 
 // Dlaczego: renderOnlineAdviceHtml odtwarza HTML wygenerowany przez blok wraz
-// with form wrapper (form-card + form). ContactForm is a molecule with its own
-// logic, so the contract test only checks the presence of the form container, not its fields.
+// with a contact card linking to the business phone.
 function renderOnlineAdviceHtml(data: OnlineAdviceData): string {
   const {
     sectionId = 'porady-online',
@@ -69,8 +68,8 @@ function renderOnlineAdviceHtml(data: OnlineAdviceData): string {
         </div>
       </div>
       <div class="mx-auto mb-14 w-3/4 border-t border-brand-dark/10"></div>
-      <div class="form-card mx-auto max-w-2xl rounded-2xl border border-brand-dark/10 bg-white p-6 sm:p-8" data-motion="fade">
-        <form id="oa" data-contact-form></form>
+      <div class="contact-card mx-auto max-w-2xl rounded-2xl border border-brand-dark/10 bg-white p-6 sm:p-8" data-motion="fade">
+        <a href="tel:+9779803205531">+977 9803205531</a>
       </div>
     </div>
   </section>`;
@@ -208,31 +207,26 @@ describe('OnlineAdvice, kontrakt renderowania', () => {
     });
   });
 
-  describe('formularz', () => {
-    it('renderuje kartę formularza .form-card z max-w-2xl', () => {
+  describe('kontakt', () => {
+    it('renderuje kartę kontaktową .contact-card z max-w-2xl', () => {
       const $ = cheerio.load(renderOnlineAdviceHtml(defaultData));
-      const card = $('.form-card');
+      const card = $('.contact-card');
       expect(card.length).toBe(1);
       expect(card.hasClass('max-w-2xl')).toBe(true);
       expect(card.hasClass('mx-auto')).toBe(true);
     });
 
-    it('form-card ma tło bg-white, ramkę brand-dark/10 i padding', () => {
+    it('contact-card ma tło bg-white, ramkę brand-dark/10 i padding', () => {
       const $ = cheerio.load(renderOnlineAdviceHtml(defaultData));
-      const card = $('.form-card');
+      const card = $('.contact-card');
       expect(card.hasClass('bg-white')).toBe(true);
       expect(card.hasClass('border-brand-dark/10')).toBe(true);
       expect(card.hasClass('p-6')).toBe(true);
     });
 
-    it('wrapper formularza zawiera form z id "oa"', () => {
+    it('karta zawiera link do telefonu firmy', () => {
       const $ = cheerio.load(renderOnlineAdviceHtml(defaultData));
-      expect($('.form-card form#oa').length).toBe(1);
-    });
-
-    it('form ma atrybut data-contact-form (kontrakt ContactForm)', () => {
-      const $ = cheerio.load(renderOnlineAdviceHtml(defaultData));
-      expect($('form[data-contact-form]').length).toBe(1);
+      expect($('.contact-card a[href="tel:+9779803205531"]').length).toBe(1);
     });
   });
 

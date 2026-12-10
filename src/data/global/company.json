@@ -19,12 +19,6 @@
   "krs": "",
   "regon": "",
   "siteUrl": "https://p4mahakalsolution.com.np/",
-  "smtp": {
-    "smtpHost": "smtp.example.com",
-    "smtpPort": 587,
-    "smtpUser": "noreply@yourcompany.com",
-    "smtpPass": ""
-  },
   "socials": {
     "facebook": "https://www.facebook.com/profile.php?id=61597520843070",
     "instagram": "",

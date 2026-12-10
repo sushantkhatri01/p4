@@ -1,6 +1,5 @@
 // clean-dist.mjs, ostatnia linia obrony: usuwa z dist/ dev-only śmieci,
-// które mogły powstać mimo scope-pages (deny list z BUILD_SCOPE) oraz pliki
-// serwerowe (send-form.php) niepotrzebne w statycznym deploymencie.
+// które mogły powstać mimo scope-pages (deny list z BUILD_SCOPE).
 //
 // WAŻNE: strony spoza zakresu NIE są tu usuwane, nie są w ogóle budowane
 // (scope-pages.mjs przenosi je do _disabled/ przed astro build).
@@ -33,13 +32,6 @@ if (!fs.existsSync(dist)) {
 }
 
 const toRemove = [];
-
-// Pliki serwerowe z public, których klient nie potrzebuje w statycznym dist
-const publicFiles = ['send-form.php'];
-for (const f of publicFiles) {
-  const fullPath = path.join(dist, f);
-  if (fs.existsSync(fullPath)) toRemove.push(fullPath);
-}
 
 // Katalogi i strony z deny listy (gdyby mimo scope-pages powstały)
 const walkDist = (dir) => {

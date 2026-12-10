@@ -276,27 +276,6 @@
   --ui-glow-blur: blur(36px);
 }
 
-/* Formularz kontaktu: glow w rogu + inset shadow panelu. */
-.ui-contact-form-glow {
-  position: absolute;
-  top: -5rem;
-  right: -5rem;
-  width: 22rem;
-  height: 18rem;
-  pointer-events: none;
-  z-index: 0;
-  background: radial-gradient(
-    ellipse 72% 68% at 100% 0%,
-    color-mix(in oklch, var(--color-brand-primary) 42%, transparent) 0%,
-    color-mix(in oklch, var(--color-brand-primary) 16%, transparent) 42%,
-    transparent 78%
-  );
-  filter: blur(34px);
-}
-.ui-contact-form-panel {
-  box-shadow: inset -1.5rem 1.5rem 4rem -2.5rem color-mix(in oklch, var(--color-brand-primary) 34%, transparent);
-}
-
 /* CTA: Gradient from the top of a section with a full-screen photo in the background.*/
 .ui-glow-cta {
   top: 0;

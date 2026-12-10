@@ -51,12 +51,10 @@ The project is a static Astro site. Cloudflare Pages can build it from GitHub an
 
 `.node-version` pins the build environment to Node.js 22.12.0. `wrangler.jsonc` records the Pages project name and output directory. Cloudflare response headers and the `/ne` trailing-slash redirect are in `public/_headers` and `public/_redirects`.
 
-## Contact form
+## Contact options
 
-The static build excludes `send-form.php`; Cloudflare Pages does not execute PHP. If a deployed page uses the contact form, its endpoint must be hosted separately or replaced with a Cloudflare Pages Function or a form provider.
-
-Do not commit SMTP credentials, API keys or other secrets. Keep them in environment variables on the hosting provider.
+The website is a static frontend and has no server-side contact form or backend. Visitors can contact the business using the phone and WhatsApp links.
 
 ## Final checks
 
-After deployment, verify both language versions, mobile navigation, canonical URL, sitemap.xml, robots.txt, favicon, Open Graph image and custom domain. Test the contact form only after its endpoint has been configured.
+After deployment, verify both language versions, mobile navigation, canonical URL, sitemap.xml, robots.txt, favicon, Open Graph image, phone and WhatsApp links, and custom domain.

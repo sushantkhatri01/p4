@@ -75,8 +75,6 @@ describe('JSON Data Integrity', () => {
 
   it('nowe JSON-y mają wymagane klucze', () => {
     const requiredKeys: Record<string, string[]> = {
-      // Form: button labels and success message
-      'src/data/global/form-messages.json': ['submitLabel', 'submittingLabel', 'successMessage'],
       'src/data/global/cookie-consent.json': ['title', 'acceptLabel'],
       'src/data/global/lightbox.json': ['closeLabel'],
       'src/data/navigation/breadcrumbs.json': ['homeLabel'],
