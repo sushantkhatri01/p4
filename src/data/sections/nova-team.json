@@ -1,0 +1,13 @@
+{
+  "title": "From first conversation to launch",
+  "description": "We start by listening and studying how your business works. Then we agree on the scope, build the solution and help you put it to work.",
+  "image": "/assets/images/3.jpeg",
+  "imageAlt": "Working at a laptop",
+  "checks": ["Onsite analysis", "Workflow study", "Development", "Launch support"],
+  "teamCount": "4",
+  "teamLabel": "steps from requirements to launch",
+  "teamAriaLabel": "Our project process",
+  "teamAvatars": [],
+  "buttonLabel": "Poznaj zespół",
+  "buttonHref": "#zespol"
+}

@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "P4 Mahakal Solution & IT Services",
+  "defaultDescription": "Affordable website and software development, starting with onsite requirement analysis and workflow study.",
+  "defaultOgImage": "/og-image.png",
+  "index": false,
+  "follow": true,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "facebookPixelId": "",
+    "clarityId": ""
+  }
+}

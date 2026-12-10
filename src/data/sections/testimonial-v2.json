@@ -1,0 +1,10 @@
+{
+  "title": "Built around customer needs",
+  "description": "A practical commitment to clear communication, dependable service and useful outcomes.",
+  "avatarAltPrefix": "Photo of",
+  "items": [
+    { "quote": "We focus on understanding the problem before recommending hardware, software or a new system.", "author": "P4 Mahakal", "initials": "P4", "role": "Practical IT support", "avatar": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp" },
+    { "quote": "Clear diagnosis, straightforward communication and reliable follow-through are central to every service visit.", "author": "P4 Mahakal", "initials": "P4", "role": "Responsive maintenance", "avatar": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp" },
+    { "quote": "Solutions are selected for real operating needs: stability, usability and room to grow.", "author": "P4 Mahakal", "initials": "P4", "role": "Business technology solutions", "avatar": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp" }
+  ]
+}

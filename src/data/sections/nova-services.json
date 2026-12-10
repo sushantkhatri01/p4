@@ -1,0 +1,12 @@
+{
+  "title": "Websites and software built for your work",
+  "description": "From an onsite requirements meeting to design, development and launch—with pricing designed to be affordable.",
+  "linkLabel": "Talk to us",
+  "linkHref": "tel:+9779803205531",
+  "items": [
+    { "number": "01.", "icon": "users", "title": "Onsite requirement analysis", "description": "We meet with you and your team to understand goals, user needs and project constraints." },
+    { "number": "02.", "icon": "list-checks", "title": "Workflow study", "description": "We map how work gets done today and identify what a website or software could simplify." },
+    { "number": "03.", "icon": "browser", "title": "Website development", "description": "We design and build modern, responsive websites tailored to your business." },
+    { "number": "04.", "icon": "code", "title": "Software development", "description": "We build practical software around your requirements and workflow, with affordable pricing." }
+  ]
+}

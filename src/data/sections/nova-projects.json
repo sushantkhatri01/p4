@@ -1,0 +1,20 @@
+{
+  "title": "First, we learn how your business works",
+  "description": "We visit onsite, understand your requirements and map your current workflow. This helps ensure your website or software solves the right problem.",
+  "linkLabel": "Discuss your idea",
+  "linkHref": "#contact",
+  "items": [
+    {
+      "category": "Web development",
+      "title": "A website built around your business",
+      "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp",
+      "alt": "Laptop z projektem strony internetowej"
+    },
+    {
+      "category": "Software development",
+      "title": "Software shaped around your workflow",
+      "image": "/assets/images/t001-nova/t001-nova-project-building.webp",
+      "alt": "Nowoczesny budynek jako przykład realizacji"
+    }
+  ]
+}

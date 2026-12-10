@@ -1,0 +1,18 @@
+{
+  "eyebrow": "ONSITE ANALYSIS / WEB DEVELOPMENT / SOFTWARE",
+  "heading": "From workflow study",
+  "headingAccent": "to a working solution",
+  "description": "P4 Mahakal helps businesses build websites and software. We visit onsite to understand your requirements and workflows, then create an affordable solution tailored to your needs.",
+  "primaryCTA": { "label": "Talk to us", "href": "tel:+9779803205531" },
+  "secondaryCTA": { "label": "Explore services", "href": "#services" },
+  "trustedBy": "Solutions for",
+  "trustItems": ["SMALL BUSINESSES", "SHOPS", "OFFICES", "SERVICES", "TEAMS"],
+  "image": "/assets/images/1.jpeg",
+  "imageAlt": "Working at a laptop",
+  "stats": [
+    { "value": "Onsite", "label": "Requirement analysis" },
+    { "value": "Workflow", "label": "Study and planning" },
+    { "value": "Websites", "label": "Custom development" },
+    { "value": "Software", "label": "Built for your needs" }
+  ]
+}

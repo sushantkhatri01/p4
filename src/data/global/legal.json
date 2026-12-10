@@ -1,0 +1,18 @@
+{
+  "en": {
+    "updatedLabel": "Last updated:",
+    "legalBackLabel": "Back to home",
+    "legalFaqTitle": "Questions about legal matters?",
+    "legalFaqText": "Contact us directly and we will clarify any doubts.",
+    "legalContactCta": "Go to contact",
+    "legalContactHref": "/#kontakt"
+  },
+  "ne": {
+    "updatedLabel": "अन्तिम अद्यावधिक:",
+    "legalBackLabel": "मुखपृष्ठमा फर्कनुहोस्",
+    "legalFaqTitle": "कानुनी विषयमा प्रश्न छ?",
+    "legalFaqText": "हामीलाई सिधै सम्पर्क गर्नुहोस्, हामी तपाईंको जिज्ञासा स्पष्ट पार्नेछौँ।",
+    "legalContactCta": "सम्पर्कमा जानुहोस्",
+    "legalContactHref": "/#kontakt"
+  }
+}

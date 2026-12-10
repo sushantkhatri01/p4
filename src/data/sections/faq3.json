@@ -1,0 +1,22 @@
+{
+  "title": "Frequently asked questions",
+  "description": "What to expect when you work with us on a website or software project.",
+  "items": [
+    {
+      "q": "Why start with an onsite analysis?",
+      "a": "Meeting you and studying your workflow helps us understand the real needs before recommending a solution."
+    },
+    {
+      "q": "What kind of websites and software do you build?",
+      "a": "We build websites and software tailored to your requirements, users and business processes."
+    },
+    {
+      "q": "Are your services affordable?",
+      "a": "We aim for fair, budget-conscious pricing and can tailor the scope to your budget. We discuss the proposed solution and cost before work begins."
+    },
+    {
+      "q": "Do you help after the project launches?",
+      "a": "Yes. We can help with deployment, handover guidance and follow-up improvements or development."
+    }
+  ]
+}

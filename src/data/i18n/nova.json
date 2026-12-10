@@ -1,0 +1,252 @@
+{
+  "ne": {
+    "page": {
+      "title": "P4 Mahakal Solution & IT Services",
+      "description": "हामी किफायती मूल्यमा वेबसाइट र सफ्टवेयर विकास गर्छौँ। आवश्यकता बुझ्न र कार्यप्रवाह अध्ययन गर्न पहिले तपाईंको कार्यस्थलमै आउँछौँ।",
+      "heading": "तपाईंको कार्यप्रवाहलाई डिजिटल समाधानमा बदलौँ"
+    },
+    "navigation": {
+      "menu": [
+        { "label": "हाम्रो प्रक्रिया", "href": "#zespol" },
+        { "label": "सेवाहरू", "href": "#uslugi" },
+        { "label": "प्रश्नोत्तर", "href": "#faq3" }
+      ],
+      "cta": {
+        "label": "हामीसँग कुरा गर्नुहोस्",
+        "hoverLabel": "फोन गर्नुहोस्",
+        "href": "tel:+9779803205531"
+      },
+      "aria": {
+        "menuOpen": "नेभिगेसन मेनु खोल्नुहोस्",
+        "menuClose": "मेनु बन्द गर्नुहोस्",
+        "menuExpand": "उपमेनु खोल्नुहोस्",
+        "navMain": "मुख्य नेभिगेसन",
+        "drawer": "नेभिगेसन मेनु"
+      },
+      "languageLabel": "भाषा छान्नुहोस्"
+    },
+    "sections": {
+      "nova-hero-wireframe": {
+        "eyebrow": "स्थलगत आवश्यकता विश्लेषण / वेबसाइट विकास / सफ्टवेयर",
+        "heading": "कार्यप्रवाह बुझेर",
+        "headingAccent": "काम गर्ने समाधानसम्म",
+        "description": "P4 Mahakal ले व्यवसायका लागि वेबसाइट र सफ्टवेयर बनाउँछ। तपाईंको आवश्यकता र कार्यप्रवाह बुझ्न हामी कार्यस्थलमै आउँछौँ, त्यसपछि तपाईंको आवश्यकता अनुसार किफायती समाधान विकास गर्छौँ।",
+        "primaryCTA": { "label": "हामीसँग कुरा गर्नुहोस्", "href": "tel:+9779803205531" },
+        "secondaryCTA": { "label": "सेवाहरू हेर्नुहोस्", "href": "#uslugi" },
+        "trustedBy": "यीका लागि समाधान",
+        "trustItems": ["साना व्यवसाय", "पसल", "कार्यालय", "सेवा व्यवसाय", "टोली"],
+        "image": "/assets/images/1.jpeg",
+        "imageAlt": "ल्यापटपमा काम गर्दै",
+        "stats": [
+          { "value": "स्थलगत", "label": "आवश्यकता विश्लेषण" },
+          { "value": "कार्यप्रवाह", "label": "अध्ययन र योजना" },
+          { "value": "वेबसाइट", "label": "आवश्यकता अनुसार विकास" },
+          { "value": "सफ्टवेयर", "label": "तपाईंको कामअनुसार" }
+        ]
+      },
+      "nova-projects": {
+        "title": "पहिले तपाईंको व्यवसाय कसरी चल्छ बुझ्छौँ",
+        "description": "हामी कार्यस्थलमै आएर आवश्यकता बुझ्छौँ र हालको कार्यप्रवाह अध्ययन गर्छौँ। यसले वेबसाइट वा सफ्टवेयरले सही समस्या समाधान गर्छ भन्ने सुनिश्चित गर्छ।",
+        "linkLabel": "आफ्नो योजना सुनाउनुहोस्",
+        "linkHref": "#kontakt",
+        "items": [
+          { "category": "वेबसाइट विकास", "title": "तपाईंको व्यवसायअनुसारको वेबसाइट", "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp", "alt": "वेबसाइट देखाइएको ल्यापटप" },
+          { "category": "सफ्टवेयर विकास", "title": "तपाईंको कार्यप्रवाहअनुसारको सफ्टवेयर", "image": "/assets/images/t001-nova/t001-nova-project-building.webp", "alt": "आधुनिक कार्यस्थल" }
+        ]
+      },
+      "nova-services": {
+        "title": "तपाईंको कामअनुसार वेबसाइट र सफ्टवेयर",
+        "description": "स्थलगत आवश्यकता विश्लेषणदेखि डिजाइन, विकास र सुरुवातसम्म—किफायती मूल्यमा।",
+        "linkLabel": "फोन गर्नुहोस्",
+        "linkHref": "tel:+9779803205531",
+        "items": [
+          { "number": "01.", "icon": "users", "title": "स्थलगत आवश्यकता विश्लेषण", "description": "तपाईं र तपाईंको टोलीसँग भेटेर लक्ष्य, प्रयोगकर्ताको आवश्यकता र सीमाहरू बुझ्छौँ।" },
+          { "number": "02.", "icon": "list-checks", "title": "कार्यप्रवाह अध्ययन", "description": "हाल काम कसरी भइरहेको छ अध्ययन गर्छौँ र वेबसाइट वा सफ्टवेयरले के सजिलो बनाउन सक्छ पहिचान गर्छौँ।" },
+          { "number": "03.", "icon": "browser", "title": "वेबसाइट विकास", "description": "तपाईंको व्यवसायअनुसार आधुनिक र सबै स्क्रिनमा चल्ने वेबसाइट डिजाइन तथा विकास गर्छौँ।" },
+          { "number": "04.", "icon": "code", "title": "सफ्टवेयर विकास", "description": "तपाईंको आवश्यकता र कार्यप्रवाहअनुसार उपयोगी सफ्टवेयर किफायती मूल्यमा बनाउँछौँ।" }
+        ]
+      },
+      "nova-team": {
+        "title": "पहिलो कुराकानीदेखि सुरुवातसम्म",
+        "description": "पहिले तपाईंको कुरा सुन्छौँ र व्यवसायको काम गर्ने तरिका अध्ययन गर्छौँ। त्यसपछि कामको दायरा तय गरेर समाधान विकास र कार्यान्वयनमा सहयोग गर्छौँ।",
+        "image": "/assets/images/3.jpeg",
+        "imageAlt": "ल्यापटपमा काम गर्दै",
+        "checks": ["स्थलगत आवश्यकता विश्लेषण", "कार्यप्रवाह अध्ययन", "विकास", "सुरुवातमा सहयोग"],
+        "teamCount": "4",
+        "teamLabel": "आवश्यकतादेखि सुरुवातसम्मका चरण",
+        "teamAriaLabel": "हाम्रो परियोजना प्रक्रिया",
+        "teamAvatars": [],
+        "buttonLabel": "हामीसँग कुरा गर्नुहोस्",
+        "buttonHref": "tel:+9779803205531"
+      },
+      "faq3": {
+        "title": "बारम्बार सोधिने प्रश्नहरू",
+        "description": "वेबसाइट वा सफ्टवेयर परियोजनामा हामीसँग काम गर्दा के अपेक्षा गर्ने भन्ने जानकारी।",
+        "tagline": "प्रश्नोत्तर",
+        "items": [
+          { "q": "स्थलगत विश्लेषणबाट किन सुरु गर्नुहुन्छ?", "a": "तपाईंसँग भेटेर कार्यप्रवाह अध्ययन गर्दा समाधान सुझाउनुअघि वास्तविक आवश्यकता बुझ्न मद्दत मिल्छ।" },
+          { "q": "तपाईंहरू कस्ता वेबसाइट र सफ्टवेयर बनाउनुहुन्छ?", "a": "तपाईंको आवश्यकता, प्रयोगकर्ता र व्यवसायिक प्रक्रियाअनुसार वेबसाइट र सफ्टवेयर विकास गर्छौँ।" },
+          { "q": "तपाईंहरूको सेवा किफायती छ?", "a": "हामी उचित र बजेटअनुकूल मूल्य राख्ने प्रयास गर्छौँ। काम सुरु गर्नुअघि प्रस्तावित समाधान र लागतबारे छलफल गर्छौँ।" },
+          { "q": "परियोजना सुरु भएपछि पनि सहयोग गर्नुहुन्छ?", "a": "गर्छौँ। कार्यान्वयन, प्रयोगसम्बन्धी जानकारी र थप सुधार वा विकासमा सहयोग गर्न सक्छौँ।" }
+        ]
+      },
+      "testimonial-v2": {
+        "title": "मिलेर सही समाधान बनाऔँ",
+        "description": "तपाईंको आवश्यकता र दैनिक कार्यप्रवाहले हामीले योजना बनाउने वेबसाइट वा सफ्टवेयरको दिशा तय गर्छ।",
+        "tagline": "हामी कसरी काम गर्छौँ",
+        "avatarAltPrefix": "तस्बिर",
+        "items": [
+          { "quote": "परियोजनाको लक्ष्य बुझ्न कुराकानी र आवश्यकता विश्लेषणबाट सुरु गर्छौँ।", "author": "P4 Mahakal", "initials": "०१", "role": "स्थलगत आवश्यकता विश्लेषण", "avatar": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp" },
+          { "quote": "विकास सुरु गर्नुअघि कार्यप्रवाह अध्ययन गरी कामको दायरा तय गर्छौँ।", "author": "P4 Mahakal", "initials": "०२", "role": "कार्यप्रवाह अध्ययन", "avatar": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp" },
+          { "quote": "तपाईंको आवश्यकता अनुसार वेबसाइट र सफ्टवेयर किफायती मूल्यमा विकास गर्छौँ।", "author": "P4 Mahakal", "initials": "०३", "role": "विकास र सुरुवात", "avatar": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp" }
+        ]
+      }
+    },
+    "footer": {
+      "eyebrow": "वेबसाइट वा सफ्टवेयर बनाउने सोचमा हुनुहुन्छ?",
+      "heading": "कुराकानीबाट सुरु गरौँ",
+      "description": "तपाईंको आवश्यकता, व्यवसायको कार्यप्रवाह र बजेटअनुकूल समाधानबारे छलफल गरौँ।",
+      "primaryLabel": "हामीसँग कुरा गर्नुहोस्",
+      "primaryHref": "tel:+9779803205531",
+      "secondaryLabel": "सेवाहरू हेर्नुहोस्",
+      "secondaryHref": "#uslugi",
+      "legalLinks": [],
+      "footerLinks": [
+        { "label": "हाम्रो प्रक्रिया", "href": "#zespol" },
+        { "label": "सेवाहरू", "href": "#uslugi" },
+        { "label": "प्रश्नोत्तर", "href": "#faq3" }
+      ],
+      "ariaLegal": "कानुनी कागजातहरू",
+      "ariaNavigation": "फुटर नेभिगेसन",
+      "copyright": "सर्वाधिकार सुरक्षित।",
+      "attributionPrefix": "",
+      "attributionLinkLabel": "",
+      "attributionLinkHref": ""
+    }
+  },
+  "en": {
+    "page": {
+      "title": "P4 Mahakal Solution & IT Services",
+      "description": "Affordable website and software development, starting with onsite requirement analysis and workflow study.",
+      "heading": "Turn your workflow into a digital solution"
+    },
+    "navigation": {
+      "menu": [
+        { "label": "Our process", "href": "#zespol" },
+        { "label": "Services", "href": "#services" },
+        { "label": "FAQ", "href": "#faq3" }
+      ],
+      "cta": {
+        "label": "Talk to us",
+        "hoverLabel": "Call us",
+        "href": "tel:+9779803205531"
+      },
+      "aria": {
+        "menuOpen": "Open navigation menu",
+        "menuClose": "Close menu",
+        "menuExpand": "Expand submenu",
+        "navMain": "Main navigation",
+        "drawer": "Navigation menu"
+      },
+      "languageLabel": "Choose language"
+    },
+    "sections": {
+      "nova-hero-wireframe": {
+        "eyebrow": "ONSITE ANALYSIS / WEB DEVELOPMENT / SOFTWARE",
+        "heading": "From workflow study",
+        "headingAccent": "to a working solution",
+        "description": "P4 Mahakal helps businesses build websites and software. We visit onsite to understand your requirements and workflows, then create an affordable solution tailored to your needs.",
+        "primaryCTA": { "label": "Talk to us", "href": "tel:+9779803205531" },
+        "secondaryCTA": { "label": "Explore services", "href": "#services" },
+        "trustedBy": "Solutions for",
+        "trustItems": ["SMALL BUSINESSES", "SHOPS", "OFFICES", "SERVICES", "TEAMS"],
+        "image": "/assets/images/1.jpeg",
+        "imageAlt": "Working at a laptop",
+        "stats": [
+            { "value": "Onsite", "label": "Requirement analysis" },
+            { "value": "Workflow", "label": "Study and planning" },
+            { "value": "Websites", "label": "Custom development" },
+            { "value": "Software", "label": "Built for your needs" }
+        ]
+      },
+      "nova-projects": {
+        "title": "First, we learn how your business works",
+        "description": "We visit onsite, understand your requirements and map your current workflow. This helps ensure your website or software solves the right problem.",
+        "linkLabel": "Discuss your idea",
+        "linkHref": "#contact",
+        "items": [
+          { "category": "Web development", "title": "A website built around your business", "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp", "alt": "Laptop displaying a website" },
+          { "category": "Software development", "title": "Software shaped around your workflow", "image": "/assets/images/t001-nova/t001-nova-project-building.webp", "alt": "Modern workplace" }
+        ]
+      },
+      "nova-services": {
+        "title": "Websites and software built for your work",
+        "description": "From an onsite requirements meeting to design, development and launch—with pricing designed to be affordable.",
+        "linkLabel": "Talk to us",
+        "linkHref": "tel:+9779803205531",
+        "items": [
+          { "number": "01.", "icon": "users", "title": "Onsite requirement analysis", "description": "We meet with you and your team to understand goals, user needs and project constraints." },
+          { "number": "02.", "icon": "list-checks", "title": "Workflow study", "description": "We map how work gets done today and identify what a website or software could simplify." },
+          { "number": "03.", "icon": "browser", "title": "Website development", "description": "We design and build modern, responsive websites tailored to your business." },
+          { "number": "04.", "icon": "code", "title": "Software development", "description": "We build practical software around your requirements and workflow, with affordable pricing." }
+        ]
+      },
+      "nova-team": {
+        "title": "From first conversation to launch",
+        "description": "We start by listening and studying how your business works. Then we agree on the scope, build the solution and help you put it to work.",
+        "image": "/assets/images/3.jpeg",
+        "imageAlt": "Working at a laptop",
+        "checks": ["Onsite analysis", "Workflow study", "Development", "Launch support"],
+        "teamCount": "4",
+        "teamLabel": "steps from requirements to launch",
+        "teamAriaLabel": "Our project process",
+        "teamAvatars": [],
+        "buttonLabel": "Talk to us",
+        "buttonHref": "tel:+9779803205531"
+      },
+      "faq3": {
+        "title": "Frequently asked questions",
+        "description": "What to expect when you work with us on a website or software project.",
+        "tagline": "FAQ",
+        "items": [
+          { "q": "Why start with an onsite analysis?", "a": "Meeting you and studying your workflow helps us understand the real needs before recommending a solution." },
+          { "q": "What kind of websites and software do you build?", "a": "We build websites and software tailored to your requirements, users and business processes." },
+          { "q": "Are your services affordable?", "a": "We aim for fair, budget-conscious pricing and can tailor the scope to your budget. We discuss the proposed solution and cost before work begins." },
+          { "q": "Do you help after the project launches?", "a": "Yes. We can help with deployment, handover guidance and follow-up improvements or development." }
+        ]
+      },
+      "testimonial-v2": {
+        "title": "Let's build the right solution",
+        "description": "Your requirements and day-to-day workflow guide the website or software we plan together.",
+        "tagline": "How we work",
+        "avatarAltPrefix": "Photo of",
+        "items": [
+          { "quote": "We begin with a conversation and requirements analysis to understand the goal of your project.", "author": "P4 Mahakal", "initials": "01", "role": "Onsite requirement analysis", "avatar": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp" },
+          { "quote": "We study your workflow and agree on the scope before development begins.", "author": "P4 Mahakal", "initials": "02", "role": "Workflow study", "avatar": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp" },
+          { "quote": "We build websites and software with practical, affordable scope tailored to your needs.", "author": "P4 Mahakal", "initials": "03", "role": "Development and launch", "avatar": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp" }
+        ]
+      }
+    },
+    "footer": {
+      "eyebrow": "Need a website or custom software?",
+      "heading": "Let's start with a conversation",
+      "description": "Let's discuss your requirements, your business workflow and a solution that fits your budget.",
+      "primaryLabel": "Talk to us",
+      "primaryHref": "tel:+9779803205531",
+      "secondaryLabel": "Explore services",
+      "secondaryHref": "#services",
+      "legalLinks": [],
+      "footerLinks": [
+        { "label": "Our process", "href": "#zespol" },
+        { "label": "Services", "href": "#services" },
+        { "label": "FAQ", "href": "#faq3" }
+      ],
+      "ariaLegal": "Legal documents",
+      "ariaNavigation": "Footer navigation",
+      "copyright": "All rights reserved.",
+      "attributionPrefix": "",
+      "attributionLinkLabel": "",
+      "attributionLinkHref": ""
+    }
+  }
+}

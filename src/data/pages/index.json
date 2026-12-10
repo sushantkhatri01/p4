@@ -1,0 +1,15 @@
+{
+  "seo": {
+    "title": "P4 Mahakal Solution & IT Services",
+    "description": "Affordable website and software development, starting with onsite requirement analysis and workflow study."
+  },
+  "heading": "Turn your workflow into a digital solution",
+  "sections": [
+    { "id": "navbar", "variant": "floating" },
+    { "id": "hero", "variant": "nova" },
+    { "id": "novaServices", "variant": "default" },
+    { "id": "novaTeam", "variant": "default" },
+    { "id": "faq3", "variant": "default" },
+    { "id": "footer", "variant": "nova" }
+  ]
+}
